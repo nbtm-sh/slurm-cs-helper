@@ -59,7 +59,6 @@ function print-queue() {
 JOB_ID=$1
 NO_SU=${NO_SU:-0} # Skips switch user
 TMP_OUT=$(mktemp)
-shift
 QUEUE_DATA="$(get-queue $@)"
 print-queue
 
