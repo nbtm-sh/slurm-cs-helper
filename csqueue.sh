@@ -1,4 +1,6 @@
 #!/bin/bash
+# Written by Nathan Glades <n.glades@unsw.edu.au>
+# Structural Biology Facility, University of New South Wales
 
 function get-queue() {
 	squeue $@ --json | jq -r
