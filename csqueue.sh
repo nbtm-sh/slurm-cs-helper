@@ -54,6 +54,7 @@ function print-queue() {
 		fi
 	done
 	column -t < $TMP_OUT
+	rm $TMP_OUT
 }
 
 JOB_ID=$1
